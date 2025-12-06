@@ -76,7 +76,7 @@ Built with the latest web technologies, it offers a stunning visual experience w
   **图标同步优化**：智能缓存与去重算法，最小化存储占用与带宽消耗。
 
 - **Optimistic UI**: Instant interactions with background saving.  
-  **乐观 UI**：操作即时响应，后台异步保存，体验极致流畅。
+  **美观 UI**：操作即时响应，后台异步保存，体验极致流畅。
 
 - **Local First**: Prioritizes local storage for instant loading.  
   **本地优先**：优先加载本地缓存，实现秒开。
