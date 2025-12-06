@@ -1,0 +1,16 @@
+services:
+  jg_nav:
+    image: jg_nav:latest
+    build: .
+    container_name: jg_nav
+    ports:
+      - "2266:3000"
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=file:/app/data/dev.db
+    volumes:
+      - jg_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  jg_data:
