@@ -108,8 +108,8 @@ Built with the latest web technologies, it offers a stunning visual experience w
 
 1. **Clone the repository | 克隆仓库**
    ```bash
-   git clone https://github.com/yourusername/jiguang-nav.git
-   cd jiguang-nav
+   git clone https://github.com/fm222/jg_nav.git
+   cd jg-nav
    ```
 
 2. **Install dependencies | 安装依赖**
